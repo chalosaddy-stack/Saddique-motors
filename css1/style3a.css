@@ -1,0 +1,41 @@
+body{
+    background-image:url(../images/background.webp) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#para1{
+    color: rgb(175, 38, 38);
+    background-color: rgb(128, 162, 170);
+    height: 70px;
+}
+#para2{
+    color: rgb(10, 10, 10);
+    height: 70px;
+background-color: rgba(53, 243, 5, 0.342);
+}
+#para3{
+    color: rgb(255, 0, 85);
+    background-color: rgba(226, 43, 195, 0.363);
+    height: 70px;
+}
+.para4{
+    color: rgb(0, 255, 76);
+    background-color: rgba(165, 42, 42, 0.527);
+    height: 70px;
+}
+#div1{
+color: turquoise;
+height: 70px;
+background-color:red;
+overflow: auto;
+
+}
+
+#div2{
+width: 1200px;
+text-align: center;
+padding: 20px;
+text-decoration-color: blue;
+word-spacing: 5px;
+background-color: yellow;
+}

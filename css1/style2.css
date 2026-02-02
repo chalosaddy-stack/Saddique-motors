@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(24, 172, 56);
+}
+p{
+    text-align: center;
+}
+h1{
+    letter-spacing: 10px;
+    word-spacing:50px;
+    text-align: center;
+   border: 2px solid white
+}
+a{
+   text-decoration: none;
+   background-color: rgb(60, 91, 190); 
+   margin: 20px;
+   color: aliceblue;
+padding: 10px;
+}

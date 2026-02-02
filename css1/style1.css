@@ -1,0 +1,53 @@
+body{
+    background-color: rgb(156, 137, 30);
+}
+p{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-indent: 20px;
+    line-height: 30px;
+}
+h1{
+    text-shadow: 2px 2px rgb(25, 90, 231);
+    letter-spacing: 10px;
+    word-spacing: 50px;
+    text-align: center;   
+}
+/* Box model */
+div{
+width: 800px;
+color: aqua;
+background-image: none;
+background-color:rgb(110, 52, 42) ;
+overflow: scroll;
+
+    /* padding is the space between the content and the body.It increases the inner space. */
+padding-top: 30px;
+padding-right: 50px;
+padding-left: 50px;
+padding-bottom: 30px;
+
+/* border-line around the padding and the content,makes the box visible */
+border-left: 10px solid blue;
+border-right: 10px dotted green;
+border-top: 10px groove purple;
+border-bottom: 10px double white;
+/* margin controls the spacing between element */
+margin-top: 60px;
+margin-bottom: 60px;
+margin-right: 60px;
+margin: 50px;
+}
+/* end of the box model */
+a{
+    color: azure;
+    background-color: black;
+    padding: 20px;
+    margin: 20px;
+    text-decoration-line: none;
+    text-align: center;
+}
+a:hover{
+    background-color: tomato;
+}

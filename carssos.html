@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="css1/style4.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <script src="js/bootstrap.js"></script>
+    <style>
+        body {
+            color:black;
+            margin: 50px;
+            padding: 80px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- navbar -->
+    <section class="row">
+        <div class="col-md-12">
+            <!-- nav tag carries all the content of the nav bar -->
+            <nav class="navbar navbar-expand-md navbar-light bg-light">
+                <a href=""class="navbar-brand"><b>SADDIQUE'S MPTORS</b></a>
+                <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarcollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <!-- div that will carry the nurve bar links -->
+                <div class="collapse navbar-collapse" id="navbarcollapse">
+                    <div class="navbar-nav">
+                        <a href="index.html" class="nav-link active">Home</a>
+                        <a href="carssos.html" class="nav-link">sign up</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+    </section><br>
+    <!-- form -->
+   
+<div class="container mt-5">
+    <form action="" class="p-4 border rounded shadow-sm bg-light">
+
+        <!-- PERSONAL DETAILS -->
+        <fieldset class="mb-4">
+            <legend class="fw-bold">PERSONAL DETAILS</legend>
+
+            <div class="mb-3">
+                <input type="text" class="form-control" placeholder="Your name">
+            </div>
+
+            <div class="mb-3">
+                <input type="email" class="form-control" placeholder="Enter Email">
+            </div>
+
+            <div class="mb-3">
+                <input type="tel" class="form-control" placeholder="Contact No">
+            </div>
+        </fieldset>
+
+        <!-- INQUIRY -->
+        <fieldset class="mb-4">
+            <legend class="fw-bold">INQUIRY</legend>
+
+            <label class="form-label">Your interest</label>
+
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="interior">
+                <label class="form-check-label" for="interior">Interior design</label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="bodykit">
+                <label class="form-check-label" for="bodykit">External body kit</label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="power">
+                <label class="form-check-label" for="power">Horse power</label>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="checkbox" id="security">
+                <label class="form-check-label" for="security">Security</label>
+            </div>
+
+            <label class="form-label mt-3">Your Gender</label>
+
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="gender" id="male">
+                <label class="form-check-label" for="male">Male</label>
+            </div>
+
+            <div class="form-check mb-3">
+                <input class="form-check-input" type="radio" name="gender" id="female">
+                <label class="form-check-label" for="female">Female</label>
+            </div>
+
+            <label class="form-label">Select Model</label>
+            <select class="form-select">
+                <option>V12</option>
+                <option>V6</option>
+                <option>Hybrid</option>
+                <option>V8</option>
+                <option>Hp13</option>
+            </select>
+        </fieldset>
+
+        <!-- COMMENT -->
+        <fieldset class="mb-4">
+            <legend class="fw-bold">LEAVE A COMMENT</legend>
+            <textarea class="form-control" rows="4" placeholder="Write your comment..."></textarea>
+        </fieldset>
+
+        <!-- BUTTONS -->
+        <div class="d-flex gap-2">
+            <input type="submit" value="Make Application" class="btn btn-primary">
+            <input type="reset" value="Clear Form" class="btn btn-secondary">
+        </div>
+
+    </form>
+</div>
+
+</body>
+
+</html>
