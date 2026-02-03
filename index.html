@@ -12,6 +12,7 @@
     <style>
         body {
             color: azure;
+            text-emphasis-color: initial;
         }
 
         h5 {
@@ -30,25 +31,50 @@
 
     <div class="container-fluid">
         <!-- navbar -->
-        <section class="row">
-            <div class="col-md-12">
-                <!-- nav tag carries all the content of the nav bar -->
-                <nav class="navbar navbar-expand-md navbar-light bg-light">
-                    <a href="" class="navbar-brand"><b><i>SADDIQUE'S MOTORS</i></b></a>
-                    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarcollapse">
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <section class="container-fluid p-0">
+            <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top shadow">
+
+                <div class="container">
+
+                    <!-- Company Brand -->
+                    <a href="#" class="navbar-brand fw-bold fs-4">
+                        SADDIQUE'S MOTORS
+                    </a>
+
+                    <!-- Mobile Toggle -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
                         <span class="navbar-toggler-icon"></span>
                     </button>
-                    <!-- div that will carry the nurve bar links -->
-                    <div class="collapse navbar-collapse" id="navbarcollapse">
-                        <div class="navbar-nav">
-                            <a href="index.html" class="nav-link active">Home</a>
-                            <a href="carssos.html" class="nav-link">Sign up</a>
-                        </div>
-                    </div>
-                </nav>
-            </div>
 
+                    <!-- Navbar Links -->
+                    <div class="collapse navbar-collapse" id="mainNavbar">
+                        <ul class="navbar-nav ms-auto align-items-md-center">
+                            <li class="nav-item">
+                                <a href="index.html" class="nav-link active">Home</a>
+                            </li>
+                    
+                            <li class="nav-item">
+                                <a href="services.html" class="nav-link">Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="Images.html" class="nav-link">Images</a>
+                            </li>
+                            <li class="nav-item ms-md-3">
+                                <a href="carssos.html" class="btn btn-danger px-4">Sign Up</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </nav>
         </section>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
 
         <!-- carousel -->
         <secection class="row">
@@ -208,7 +234,7 @@
         </section><br>
         <hr>
         <!-- section 7 -->
-        <section class="row bg-info p-4">
+        <section class="row bg-success p-4">
             <div class="col-md-4 text-dark">
                 <h4 class="text-center">About us</h4>
                 <p>We are currently located along Mombasa road next to Imara adaima mall.</P>

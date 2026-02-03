@@ -1,3 +1,6 @@
-body{
-    background-image: url(../images/bg1.jpg);
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #3b9cc5, #3caed4, #42aad6);
+    color: #ffffff;
 }
